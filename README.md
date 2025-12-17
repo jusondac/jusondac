@@ -10,12 +10,7 @@ I'm a developer based in **Bandung**, passionate about building web applications
 
 ## 📂 Recent Repositories
 
-Check out my [Project Portfolio](PROJECTS.md) for a list of my recent work.
-<!-- 
-## 📈 GitHub Stats
-
-![Jusondac's GitHub stats](https://github-readme-stats.vercel.app/api?username=jusondac&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=jusondac&layout=compact&theme=radical) -->
+Check out my [Project Portfolio](https://github.com/jusondac/jusondac/wiki/Project) for a list of my recent work.
 
 ## 📫 Connect with Me
 
